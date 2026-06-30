@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fcfcfc;
+  color: #333333;
+}
+
+header {
+  text-align: center;
+  padding: 15px;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #cccccc;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #222222;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.list-column,
+.details-column {
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+}
+
+.content h2 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  color: #555555;
+  border-bottom: 1px solid #eeeeee;
+  padding-bottom: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.episode-item {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  background-color: #f9f9f9;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.episode-item:hover {
+  background-color: #eef2ff;
+  border-color: #a5b4fc;
+}
+
+/* Details Box Layout */
+.episode-card h2 {
+  font-size: 1.5rem;
+  color: #000000;
+  border: none;
+  padding: 0;
+  margin-bottom: 10px;
+}
+
+.episode-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.description-text {
+  background-color: #fafafa;
+  padding: 12px;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+.placeholder-msg {
+  color: #777777;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .content {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
